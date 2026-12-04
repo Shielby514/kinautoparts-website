@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Anti-regression guard: no SVG allowed in og:image / twitter:image / schema.image / blog listing thumbnails.
+"""Anti-regression guard (v1.1):
+- no SVG in og:image / twitter:image / schema.image / blog listing thumbnails
+- no duplicate thumbnails across blog listing entries (user rule 2026-12-04)
 Run before every blog publish. Exit 0=PASS, 1=FAIL. Read-only, never modifies files.
 Usage: python check_blog_image_guard.py [--repo G:/KMAutopart/kinp-publish]
 """
-import os, re, sys, glob, argparse
+import os, re, sys, glob, argparse, collections
 
 def main():
     ap = argparse.ArgumentParser()
@@ -43,13 +45,35 @@ def main():
                 if url.endswith('.svg'):
                     fails.append((rel, name, url))
 
-    print(f'Scanned {scanned} pages | SVG-in-meta/thumbnail violations: {len(fails)}')
+    # ---- duplicate thumbnail check on /blog/ listing (user rule 2026-12-04) ----
+    dup_fails = []
+    listing = root + '/blog/index.html'
+    if os.path.isfile(listing):
+        ls = open(listing, encoding='utf-8', errors='ignore').read()
+        items = re.findall(r'<article class="blog-item"><a class="thumb" href="([^"]+)"><img src="([^"]+)"', ls)
+        cnt = collections.Counter(u for _, u in items)
+        for url, n in cnt.items():
+            if n > 1:
+                slugs = [h.split('/')[-2] for h, u in items if u == url]
+                dup_fails.append((url, n, slugs))
+        # also check BlogPosting schema.image duplicates
+        m = re.search(r'"blogPost":\s*\[(.*?)\]\}', ls, re.S)
+        if m:
+            simgs = re.findall(r'"image":"([^"]+)"', m.group(1))
+            sc = collections.Counter(simgs)
+            for url, n in sc.items():
+                if n > 1:
+                    dup_fails.append(('schema.image:'+url, n, []))
+
+    print(f'Scanned {scanned} pages | SVG-in-meta/thumbnail violations: {len(fails)} | duplicate thumbnails: {len(dup_fails)}')
     for f in fails[:30]:
-        print('  FAIL', f[0], f[1], f[2][-60:])
-    if fails:
-        print('GUARD FAIL - SVG found in share image or blog thumbnail')
+        print('  FAIL-SVG', f[0], f[1], f[2][-60:])
+    for url, n, slugs in dup_fails:
+        print('  FAIL-DUP', n, 'posts share', url[-50:], slugs)
+    if fails or dup_fails:
+        print('GUARD FAIL - SVG in share image OR duplicate blog thumbnails')
         sys.exit(1)
-    print('GUARD PASS - no SVG in og/twitter/schema/share thumbnails')
+    print('GUARD PASS - no SVG in og/twitter/schema/thumbnails and no duplicate blog thumbnails')
     sys.exit(0)
 
 if __name__ == '__main__':
