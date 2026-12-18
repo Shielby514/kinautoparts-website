@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="Three sources, one reference — reconcile before shipment">
+<rect width="900" height="340" fill="#f4f8fb"/>
+<text x="30" y="38" font-family="Arial" font-size="21" font-weight="bold" fill="#17324a">Three sources, one reference — reconcile before shipment</text>
+<rect x="40" y="80" width="250" height="200" rx="10" fill="#ffffff" stroke="#c9d9e5" stroke-width="2"/>
+<text x="56" y="108" font-family="Arial" font-size="16" font-weight="bold" fill="#7b050f">1  Packing list</text>
+<text x="56" y="136" font-family="Arial" font-size="13" fill="#334">Line-level reference</text>
+<text x="56" y="158" font-family="Arial" font-size="13" fill="#334">Quantity and unit</text>
+<text x="56" y="180" font-family="Arial" font-size="13" fill="#334">Your order record</text>
+<rect x="325" y="80" width="250" height="200" rx="10" fill="#ffffff" stroke="#c9d9e5" stroke-width="2"/>
+<text x="341" y="108" font-family="Arial" font-size="16" font-weight="bold" fill="#7b050f">2  Carton label</text>
+<text x="341" y="136" font-family="Arial" font-size="13" fill="#334">Printed reference</text>
+<text x="341" y="158" font-family="Arial" font-size="13" fill="#334">Batch / packing</text>
+<text x="341" y="180" font-family="Arial" font-size="13" fill="#334">Outer carton only</text>
+<rect x="610" y="80" width="250" height="200" rx="10" fill="#ffffff" stroke="#c9d9e5" stroke-width="2"/>
+<text x="626" y="108" font-family="Arial" font-size="16" font-weight="bold" fill="#7b050f">3  Part marking</text>
+<text x="626" y="136" font-family="Arial" font-size="13" fill="#334">Moulded / stamped</text>
+<text x="626" y="158" font-family="Arial" font-size="13" fill="#334">On the part itself</text>
+<text x="626" y="180" font-family="Arial" font-size="13" fill="#334">Physical evidence</text>
+</svg>
