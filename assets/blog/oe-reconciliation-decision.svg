@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="Reconciliation decision before shipment">
+<rect width="900" height="340" fill="#f4f8fb"/>
+<text x="30" y="38" font-family="Arial" font-size="21" font-weight="bold" fill="#17324a">Reconciliation decision before shipment</text>
+<rect x="30" y="80" width="270" height="230" rx="10" fill="#ffffff" stroke="#c9d9e5" stroke-width="2"/>
+<text x="46" y="108" font-family="Arial" font-size="16" font-weight="bold" fill="#7b050f">All three agree</text>
+<text x="46" y="136" font-family="Arial" font-size="13" fill="#334">Record the line</text>
+<text x="46" y="158" font-family="Arial" font-size="13" fill="#334">Attach both photos</text>
+<text x="46" y="180" font-family="Arial" font-size="13" fill="#334">Keep the full reference</text>
+<text x="46" y="202" font-family="Arial" font-size="13" fill="#334">Proceed with the line</text>
+<rect x="315" y="80" width="270" height="230" rx="10" fill="#ffffff" stroke="#c9d9e5" stroke-width="2"/>
+<text x="331" y="108" font-family="Arial" font-size="16" font-weight="bold" fill="#7b050f">Any one differs</text>
+<text x="331" y="136" font-family="Arial" font-size="13" fill="#334">Hold that line</text>
+<text x="331" y="158" font-family="Arial" font-size="13" fill="#334">Photograph label + part</text>
+<text x="331" y="180" font-family="Arial" font-size="13" fill="#334">Request written confirm</text>
+<text x="331" y="202" font-family="Arial" font-size="13" fill="#334">Do not merge lines</text>
+<rect x="600" y="80" width="270" height="230" rx="10" fill="#ffffff" stroke="#c9d9e5" stroke-width="2"/>
+<text x="616" y="108" font-family="Arial" font-size="16" font-weight="bold" fill="#7b050f">No written reply</text>
+<text x="616" y="136" font-family="Arial" font-size="13" fill="#334">Keep the line on hold</text>
+<text x="616" y="158" font-family="Arial" font-size="13" fill="#334">Do not substitute</text>
+<text x="616" y="180" font-family="Arial" font-size="13" fill="#334">Do not assume a match</text>
+<text x="616" y="202" font-family="Arial" font-size="13" fill="#334">Escalate before dispatch</text>
+</svg>
