@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="What each source can and cannot prove">
+<rect width="900" height="340" fill="#f4f8fb"/>
+<text x="30" y="38" font-family="Arial" font-size="21" font-weight="bold" fill="#17324a">What each source can and cannot prove</text>
+<rect x="30" y="80" width="270" height="230" rx="10" fill="#ffffff" stroke="#c9d9e5" stroke-width="2"/>
+<text x="46" y="108" font-family="Arial" font-size="16" font-weight="bold" fill="#7b050f">Packing list</text>
+<text x="46" y="136" font-family="Arial" font-size="13" fill="#334">Can: what you ordered</text>
+<text x="46" y="158" font-family="Arial" font-size="13" fill="#334">Can: line qty and unit</text>
+<text x="46" y="180" font-family="Arial" font-size="13" fill="#334">Cannot: what was packed</text>
+<text x="46" y="202" font-family="Arial" font-size="13" fill="#334">Cannot: label accuracy</text>
+<rect x="315" y="80" width="270" height="230" rx="10" fill="#ffffff" stroke="#c9d9e5" stroke-width="2"/>
+<text x="331" y="108" font-family="Arial" font-size="16" font-weight="bold" fill="#7b050f">Carton label</text>
+<text x="331" y="136" font-family="Arial" font-size="13" fill="#334">Can: outer carton ref</text>
+<text x="331" y="158" font-family="Arial" font-size="13" fill="#334">Can: batch / packing</text>
+<text x="331" y="180" font-family="Arial" font-size="13" fill="#334">Cannot: inner contents</text>
+<text x="331" y="202" font-family="Arial" font-size="13" fill="#334">Cannot: part marking</text>
+<rect x="600" y="80" width="270" height="230" rx="10" fill="#ffffff" stroke="#c9d9e5" stroke-width="2"/>
+<text x="616" y="108" font-family="Arial" font-size="16" font-weight="bold" fill="#7b050f">Part marking</text>
+<text x="616" y="136" font-family="Arial" font-size="13" fill="#334">Can: physical reference</text>
+<text x="616" y="158" font-family="Arial" font-size="13" fill="#334">Can: side / variant clue</text>
+<text x="616" y="180" font-family="Arial" font-size="13" fill="#334">Cannot: order quantity</text>
+<text x="616" y="202" font-family="Arial" font-size="13" fill="#334">Cannot: carton identity</text>
+</svg>
