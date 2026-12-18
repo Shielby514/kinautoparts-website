@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 506" width="900" height="506" role="img" aria-label="Three sources, one reference: packing list, carton label, part marking">
+<rect width="900" height="506" fill="#f4f8fb"/>
+<rect x="0" y="0" width="900" height="8" fill="#7b050f"/>
+<text x="45" y="78" font-family="Arial" font-size="34" font-weight="bold" fill="#17324a">Three sources, one reference</text>
+<text x="45" y="116" font-family="Arial" font-size="19" fill="#536b7b">Reconcile before shipment</text>
+<rect x="45" y="160" width="255" height="270" rx="14" fill="#ffffff" stroke="#c9d9e5" stroke-width="2"/>
+<text x="72" y="238" font-family="Arial" font-size="62" font-weight="bold" fill="#7b050f">1</text>
+<text x="72" y="292" font-family="Arial" font-size="26" font-weight="bold" fill="#17324a">Packing</text>
+<text x="72" y="326" font-family="Arial" font-size="26" font-weight="bold" fill="#17324a">list</text>
+<text x="72" y="382" font-family="Arial" font-size="17" fill="#536b7b">What you ordered</text>
+<rect x="322" y="160" width="255" height="270" rx="14" fill="#ffffff" stroke="#c9d9e5" stroke-width="2"/>
+<text x="349" y="238" font-family="Arial" font-size="62" font-weight="bold" fill="#7b050f">2</text>
+<text x="349" y="292" font-family="Arial" font-size="26" font-weight="bold" fill="#17324a">Carton</text>
+<text x="349" y="326" font-family="Arial" font-size="26" font-weight="bold" fill="#17324a">label</text>
+<text x="349" y="382" font-family="Arial" font-size="17" fill="#536b7b">Outer carton only</text>
+<rect x="599" y="160" width="255" height="270" rx="14" fill="#ffffff" stroke="#c9d9e5" stroke-width="2"/>
+<text x="626" y="238" font-family="Arial" font-size="62" font-weight="bold" fill="#7b050f">3</text>
+<text x="626" y="292" font-family="Arial" font-size="26" font-weight="bold" fill="#17324a">Part</text>
+<text x="626" y="326" font-family="Arial" font-size="26" font-weight="bold" fill="#17324a">marking</text>
+<text x="626" y="382" font-family="Arial" font-size="17" fill="#536b7b">Physical evidence</text>
+<text x="45" y="475" font-family="Arial" font-size="16" fill="#7b050f" font-weight="bold">KINP sourcing notes</text>
+</svg>
