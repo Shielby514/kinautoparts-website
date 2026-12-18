@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 340" width="900" height="340" role="img" aria-label="Read the carton label field by field">
+<rect width="900" height="340" fill="#f4f8fb"/>
+<text x="30" y="38" font-family="Arial" font-size="21" font-weight="bold" fill="#17324a">Read the carton label field by field</text>
+<rect x="30" y="80" width="400" height="230" rx="10" fill="#ffffff" stroke="#c9d9e5" stroke-width="2"/>
+<text x="46" y="108" font-family="Arial" font-size="16" font-weight="bold" fill="#7b050f">Fields to photograph</text>
+<text x="46" y="136" font-family="Arial" font-size="13" fill="#334">Complete OE reference</text>
+<text x="46" y="158" font-family="Arial" font-size="13" fill="#334">Brand / logo mark</text>
+<text x="46" y="180" font-family="Arial" font-size="13" fill="#334">Quantity and unit</text>
+<text x="46" y="202" font-family="Arial" font-size="13" fill="#334">Batch or packing code</text>
+<text x="46" y="224" font-family="Arial" font-size="13" fill="#334">Side / variant suffix</text>
+<rect x="450" y="80" width="420" height="230" rx="10" fill="#ffffff" stroke="#c9d9e5" stroke-width="2"/>
+<text x="466" y="108" font-family="Arial" font-size="16" font-weight="bold" fill="#7b050f">Do not infer from a label</text>
+<text x="466" y="136" font-family="Arial" font-size="13" fill="#334">Fitment to a vehicle</text>
+<text x="466" y="158" font-family="Arial" font-size="13" fill="#334">Inner part markings</text>
+<text x="466" y="180" font-family="Arial" font-size="13" fill="#334">Set contents</text>
+<text x="466" y="202" font-family="Arial" font-size="13" fill="#334">Interchangeability</text>
+<text x="466" y="224" font-family="Arial" font-size="13" fill="#334">Stock or lead time</text>
+</svg>
